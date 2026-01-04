@@ -1,0 +1,38 @@
+{
+  "id": "level_01",
+  "title": "Hello, C",
+  "goal": "Print text on screen. Remove fear.",
+  "theory": [
+    "C is a language to talk to the computer.",
+    "We use printf() to show text.",
+    "Program is a set of instructions."
+  ],
+  "example": {
+    "code": "#include <stdio.h>\n\nint main() {\n    printf(\"Hello World\");\n    return 0;\n}",
+    "explanation": [
+      "#include tells about printf",
+      "main() is where program starts",
+      "printf prints on screen",
+      "return 0 ends program"
+    ]
+  },
+  "mistakes": [
+    {
+      "code": "printf(\"Hello World\")",
+      "reason": "Missing semicolon ;",
+      "message": "expected ‘;’ before ‘}’"
+    }
+  ],
+  "miniTest": {
+    "task": "Change output to Hello C",
+    "expected": "Hello C"
+  },
+  "finalTask": {
+    "task": "Print: I am learning C",
+    "hints": [
+      "Remember quotes",
+      "End line with ;"
+    ]
+  },
+  "reflection": "Which part confused you more — printf or main — and why?"
+}
